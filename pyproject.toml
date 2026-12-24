@@ -7,7 +7,7 @@ name = "productivity"
 version = "0.15.0"
 description = "Python driver for AutomationDirect Productivity Series PLCs."
 dependencies = [
-  "pymodbus>=3.0.2,<3.17,!=3.10.0",
+  "pymodbus>=3.0.2,<3.18,!=3.10.0",
   "pyYAML",
 ]
 authors = [
